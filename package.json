@@ -1,0 +1,31 @@
+{
+  "name": "mogulmoulder",
+  "version": "0.1.0",
+  "description": "A private job application desk that runs on your own computer: find jobs, tailor your CV, reach recruiters, and approve everything before it is sent. Built on career-ops.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": "^22.19.0 || >=23.4.0"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "start": "node src/server.mjs",
+    "daily": "node src/cli.mjs daily",
+    "schedule": "node scripts/schedule.mjs",
+    "demo": "node scripts/demo.mjs",
+    "check:private": "node scripts/check-private.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "js-yaml": "^5.6.1",
+    "mammoth": "^1.13.1",
+    "nodemailer": "^11.1.0",
+    "unpdf": "^3.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prathamgulliya4240/mogul-molder.git"
+  }
+}

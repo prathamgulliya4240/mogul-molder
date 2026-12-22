@@ -1,0 +1,15 @@
+# Personal data. Never publish these.
+workspace/
+demo-workspace/
+.env
+*.eml
+*.pdf
+*.docx
+secrets.json
+
+# Downloaded
+engine/
+node_modules/
+
+.DS_Store
+.claude/settings.local.json
